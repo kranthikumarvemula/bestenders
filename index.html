@@ -3,91 +3,274 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BesTender - Kranthi Engineering Projects</title>
+    <title>BOQ Projects | Civil Engineering & Infrastructure Contractors</title>
+    <meta name="description" content="BOQ Projects - Class 3 Municipal Contractors in Vijayawada specializing in Railway works, Municipal tenders, Private buildings, Parks development, Dewatering, and Manpower supply.">
     <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts & FontAwesome Icons -->
-    <link href="https://googleapis.com" rel="stylesheet">
-    <link rel="stylesheet" href="https://cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
-    <!-- Premium Clean Header (Right Menu) -->
-    <header>
-        <div class="nav-container">
-            <div class="header-empty-left"></div>
-            <nav class="nav-links">
-                <a href="#" class="nav-item active">Home</a>
-                <a href="#" class="nav-item">Live Tenders</a>
-                <a href="#" class="nav-item">Premium Plans</a>
-                <a href="#" class="nav-item signup-btn">Registration</a>
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div><i class="fas fa-certificate"></i> Registered Class-3 Municipal & Govt. Contractor</div>
+            <div class="top-contacts">
+                <a href="tel:+917993745484"><i class="fas fa-phone-alt"></i> +91 79937 45484</a>
+                <a href="mailto:kranthikumar.vemula799@gmail.com"><i class="fas fa-envelope"></i> kranthikumar.vemula799@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-badge">BOQ</div>
+                <div class="logo-text">
+                    <span class="brand-name">BOQ PROJECTS</span>
+                    <span class="brand-tagline">Infra & Civil Works</span>
+                </div>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#sectors">Sectors</a>
+                <a href="#contact" class="btn-nav">Get a Quote</a>
             </nav>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
         </div>
     </header>
 
-    <!-- Hero Section with EXACT BIG LOGO from your image -->
-    <section class="premium-hero">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
         <div class="hero-overlay"></div>
-        <div class="hero-content">
-            
-            <!-- Exact Big Branding Logo Structure from Image -->
-            <div class="main-big-logo-container">
-                <!-- Large Professional Construction Crane Icon -->
-                <div class="crane-icon-wrapper">
-                    <i class="fa-solid fa-truck-pickup crane-truck-base"></i>
-                    <i class="fa-solid fa-tower-crane actual-crane-arm"></i>
-                </div>
-                <h1 class="big-brand-title">Bes<span>Tender</span></h1>
-                <p class="big-company-subtitle">Kranthi Engineering projects</p>
+        <div class="container hero-content">
+            <span class="badge">50+ Years of Family Construction Legacy</span>
+            <h1>Building Strong Foundations for Government & Private Infrastructure</h1>
+            <p>End-to-end execution of Railway projects, Municipal tenders, CC & BT roads, Commercial/Residential buildings, Parks development, and Skilled Manpower solutions across Andhra Pradesh.</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-primary">Send Project Enquiry <i class="fas fa-arrow-right"></i></a>
+                <a href="#services" class="btn btn-secondary">Explore Services</a>
             </div>
-
-            <span class="badge"><i class="fa-solid fa-circle-dot live-pulse"></i> Live AP eProcurement Feed</span>
-            <h2>Government tender information in one place!</h2>
-            <p>Official e-Procurement live data feed of the Government of Andhra Pradesh for Startups & Contractors.</p>
-            
-            <div class="modern-search-box">
-                <i class="fa-solid fa-magnifying-glass search-icon"></i>
-                <input type="text" id="searchInput" onkeyup="searchTenders()" placeholder="Search now by department, tender ID or job title...">
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>50+</h3>
+                    <p>Years Legacy</p>
+                </div>
+                <div class="stat-item">
+                    <h3>Class-3</h3>
+                    <p>Municipal License</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Quality & Safety</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Tenders Live Table Section -->
-    <section class="main-content-area">
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container about-grid">
+            <div class="about-text">
+                <span class="section-subtitle">ABOUT BOQ PROJECTS</span>
+                <h2>Trusted Infrastructure Partner Headquartered in Vijayawada</h2>
+                <p>Backed by a proud 50-year family heritage in the civil construction industry, <strong>BOQ Projects</strong> delivers high-precision engineering, transparent billing (BOQ execution), and timely completion for both public sector tenders and private developments.</p>
+                <p>Led by <strong>Vemula Kranthi Kumar</strong>, we combine deep field expertise with modern project management to execute complex civil, structural, and municipal works.</p>
+                <ul class="about-list">
+                    <li><i class="fas fa-check-circle"></i> Licensed Municipal Corporation Contractor (Class-3)</li>
+                    <li><i class="fas fa-check-circle"></i> Experienced in Indian Railways & Govt. e-Procurement Tenders</li>
+                    <li><i class="fas fa-check-circle"></i> Heavy Machinery, Dewatering Fleet & Certified Workforce</li>
+                </ul>
+            </div>
+            <div class="about-cards">
+                <div class="info-card navy-card">
+                    <i class="fas fa-landmark"></i>
+                    <h4>Government Tenders</h4>
+                    <p>Strict adherence to DSR/SSR standards, quality audits, and timeline compliance for Railways & ULBs.</p>
+                </div>
+                <div class="info-card amber-card">
+                    <i class="fas fa-hard-hat"></i>
+                    <h4>Turnkey Execution</h4>
+                    <p>From ground leveling and foundation to finishing, structural fabrication, and site handover.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section bg-light">
         <div class="container">
             <div class="section-header">
-                <div class="title-left">
-                    <div class="live-dot"></div>
-                    <h3>Today's Active Tenders</h3>
-                </div>
-                <span class="tender-count" id="totalCount">Loading Tenders...</span>
+                <span class="section-subtitle">OUR CORE CAPABILITIES</span>
+                <h2>Comprehensive Construction & Infra Services</h2>
+                <p>Delivering reliable civil engineering and workforce solutions tailored to project specifications.</p>
             </div>
-            
-            <div class="premium-table-wrapper">
-                <table id="tenderTable">
-                    <thead>
-                        <tr>
-                            <th onclick="sortTenderTable('deptName')" style="cursor: pointer;">Department Name <i class="fa-solid fa-sort sort-icon-table"></i></th>
-                            <th onclick="sortTenderTable('id')" style="cursor: pointer;">Tender ID <i class="fa-solid fa-sort sort-icon-table"></i></th>
-                            <th>Tender Notice Number</th>
-                            <th>Tender Category</th>
-                            <th>Name of Work</th>
-                            <th onclick="sortTenderTable('value')" style="cursor: pointer;">Estimated Contract Value <i class="fa-solid fa-sort sort-icon-table"></i></th>
-                            <th onclick="sortTenderTable('startDate')" style="cursor: pointer;">Start Date & Time <i class="fa-solid fa-sort sort-icon-table"></i></th>
-                            <th onclick="sortTenderTable('date')" style="cursor: pointer;">Closing Date & Time <i class="fa-solid fa-sort sort-icon-table"></i></th>
-                            <th style="text-align: center;">Action</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <!-- Live Data Loads Automatically -->
-                    </tbody>
-                </table>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-train"></i></div>
+                    <h3>Railway Works & Tenders</h3>
+                    <p>Platform works, drainage systems, trackside civil infrastructure, boundary walls, and station development works.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-city"></i></div>
+                    <h3>Municipal Corporation Works</h3>
+                    <p>Public infrastructure, storm water drains, culverts, sanitation blocks, and civic amenity upgrades.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-road"></i></div>
+                    <h3>CC Roads & BT Roads</h3>
+                    <p>Heavy-duty Cement Concrete (CC) roads, Bituminous (BT) road laying, kerbs, and paver block pathways.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-building"></i></div>
+                    <h3>Private Building Construction</h3>
+                    <p>Residential apartments, commercial complexes, industrial sheds, and turnkey RCC structures.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-tree"></i></div>
+                    <h3>Parks Development & Landscaping</h3>
+                    <p>Public park rejuvenation, walking tracks, gazebos, children play area civil works, and greenery setups.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-water"></i></div>
+                    <h3>Dewatering & Ground Leveling</h3>
+                    <p>Emergency flood dewatering operations, deep excavation pumping, earthwork, and site grading.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-industry"></i></div>
+                    <h3>Structural & Fabrication Works</h3>
+                    <p>Heavy steel trusses, roofing sheds, MS gates, railings, and custom industrial metal fabrication.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-users-cog"></i></div>
+                    <h3>Manpower Supply</h3>
+                    <p>Skilled masons, bar benders, welders, site supervisors, and general civil labor for large-scale projects.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <footer>
+    <!-- Contact & Enquiry Section -->
+    <section id="contact" class="contact section">
         <div class="container">
-            <p>&copy; 2026 <span style="color:#fff; font-weight:700;">Bes</span><span style="color:#3b82f6; font-weight:700;">Tender</span> | <span style="color: #10b981; font-weight:600;">Kranthi Engineering projects</span>. All Rights Reserved.</p>
+            <div class="contact-wrapper">
+                <!-- Contact Details -->
+                <div class="contact-info">
+                    <span class="section-subtitle light">GET IN TOUCH</span>
+                    <h2>Discuss Your Project or Tender Requirement</h2>
+                    <p>Looking for a reliable contractor, sub-contracting partner, or manpower supplier? Fill out the enquiry form and our team will reach out promptly.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Office Address</h4>
+                                <p>VMR Building, Ajith Singh Nagar,<br>Vijayawada - 520015, Andhra Pradesh</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="c-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <h4>Phone / WhatsApp</h4>
+                                <p><a href="tel:+917993745484">+91 79937 45484</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="c-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Address</h4>
+                                <p><a href="mailto:kranthikumar.vemula799@gmail.com">kranthikumar.vemula799@gmail.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Direct Email Enquiry Form -->
+                <div class="contact-form-box">
+                    <h3>Project Enquiry Form</h3>
+                    <form id="enquiryForm" action="https://formsubmit.co/kranthikumar.vemula799@gmail.com" method="POST">
+                        <!-- FormSubmit Configurations -->
+                        <input type="hidden" name="_subject" value="New Project Enquiry - BOQ Projects Website">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_captcha" value="false">
+
+                        <div class="form-group">
+                            <label for="name">Full Name / Organization *</label>
+                            <input type="text" id="name" name="Name_or_Company" placeholder="Enter your name or company name" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="Phone_Number" placeholder="+91 XXXXX XXXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="Email" placeholder="you@example.com">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Work Category *</label>
+                            <select id="service" name="Service_Required" required>
+                                <option value="" disabled selected>Select required service</option>
+                                <option value="Railway Works / Tender">Railway Works / Tender</option>
+                                <option value="Municipal Works">Municipal Works</option>
+                                <option value="CC / BT Roads">CC / BT Roads</option>
+                                <option value="Private Building Construction">Private Building Construction</option>
+                                <option value="Parks Development">Parks Development</option>
+                                <option value="Dewatering & Ground Leveling">Dewatering & Ground Leveling</option>
+                                <option value="Structural & Fabrication">Structural & Fabrication</option>
+                                <option value="Manpower Supply">Manpower Supply</option>
+                                <option value="Other Civil Work">Other Civil Work</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="location">Project Location</label>
+                            <input type="text" id="location" name="Project_Location" placeholder="e.g., Vijayawada, Guntur, Amaravati...">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Project Details / BOQ Scope *</label>
+                            <textarea id="message" name="Project_Details" rows="4" placeholder="Briefly describe your work requirements, timeline, or tender details..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                            Submit Enquiry <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <p id="formStatus" class="form-status"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>BOQ PROJECTS</h3>
+                <p>Civil Engineering, Government Tenders, Infrastructure & Manpower Contractors in Vijayawada.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BOQ Projects. All Rights Reserved. | VMR Building, Ajith Singh Nagar, Vijayawada - 520015</p>
+            </div>
         </div>
     </footer>
 
