@@ -3,232 +3,1129 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BOQ Projects | Civil Engineering & Infrastructure Contractors</title>
-    <meta name="description" content="BOQ Projects - Class 3 Municipal Contractors in Vijayawada specializing in Railway works, Municipal tenders, Private buildings, Parks development, Dewatering, and Manpower supply.">
-    <link rel="stylesheet" href="style.css">
+    <title>BOQ Projects | Engineering, Infrastructure & Contracting</title>
+    <meta name="description" content="BOQ Projects - Class-3 Municipal & Govt. Infrastructure Contractors in Vijayawada specializing in Railways, Municipal Tenders, Private Buildings, Parks Development, Dewatering & Manpower.">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            /* Exact Colors from BOQ Projects Logo */
+            --brand-navy: #0b2545;       /* Letter 'B' Navy */
+            --brand-navy-dark: #06162b;
+            --brand-orange: #f38020;     /* Letter 'O' Orange */
+            --brand-orange-dark: #d96b10;
+            --brand-teal: #10b981;       /* Letter 'Q' Emerald Teal */
+            --brand-teal-dark: #059669;
+            
+            --bg-white: #ffffff;
+            --bg-surface: #f8fafc;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-white);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Tricolor Brand Accent Line at Very Top */
+        .brand-ribbon {
+            height: 4px;
+            background: linear-gradient(90deg, var(--brand-navy) 0%, var(--brand-navy) 33%, var(--brand-orange) 33%, var(--brand-orange) 66%, var(--brand-teal) 66%, var(--brand-teal) 100%);
+        }
+
+        /* Top Utility Bar */
+        .top-strip {
+            background: var(--brand-navy-dark);
+            color: #e2e8f0;
+            font-size: 13px;
+            padding: 9px 0;
+        }
+
+        .top-strip-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .top-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 500;
+        }
+
+        .top-badge i {
+            color: var(--brand-teal);
+        }
+
+        .top-links {
+            display: flex;
+            gap: 22px;
+        }
+
+        .top-links a {
+            color: #e2e8f0;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .top-links a:hover {
+            color: var(--brand-orange);
+        }
+
+        /* Sticky Clean White Navbar (Matches Logo Background) */
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(11, 37, 69, 0.05);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 86px;
+        }
+
+        .logo-wrap {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            gap: 12px;
+        }
+
+        .logo-img {
+            height: 62px;
+            width: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        /* Fallback Vector Logo if logo.png isn't uploaded yet */
+        .logo-fallback {
+            display: none;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-letters {
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            line-height: 1;
+        }
+        .l-b { color: var(--brand-navy); }
+        .l-o { color: var(--brand-orange); }
+        .l-q { color: var(--brand-teal); }
+
+        .logo-sub {
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 3.5px;
+            color: var(--brand-navy);
+            display: block;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--brand-navy);
+            font-weight: 600;
+            font-size: 15px;
+            transition: color 0.2s;
+            position: relative;
+            padding: 6px 0;
+        }
+
+        .nav-links a:not(.btn-quote):hover {
+            color: var(--brand-orange);
+        }
+
+        .nav-links a:not(.btn-quote)::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2.5px;
+            background: var(--brand-teal);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:not(.btn-quote):hover::after {
+            width: 100%;
+        }
+
+        .btn-quote {
+            background: var(--brand-navy);
+            color: #ffffff !important;
+            padding: 12px 24px !important;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: all 0.25s;
+            box-shadow: 0 4px 12px rgba(11, 37, 69, 0.18);
+        }
+
+        .btn-quote:hover {
+            background: var(--brand-orange);
+            transform: translateY(-1px);
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--brand-navy);
+            cursor: pointer;
+        }
+
+        /* Hero Section (L&T Split Corporate Style on Clean Light Surface) */
+        .hero {
+            background: linear-gradient(135deg, #ffffff 0%, #f1f6fb 60%, #ecfdf5 100%);
+            padding: 75px 0 95px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .pill-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #ffffff;
+            border: 1px solid var(--border);
+            padding: 7px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--brand-navy);
+            margin-bottom: 22px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .pill-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--brand-teal);
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            font-weight: 800;
+            color: var(--brand-navy);
+            line-height: 1.16;
+            margin-bottom: 20px;
+            letter-spacing: -0.6px;
+        }
+
+        .hero h1 span.orange { color: var(--brand-orange); }
+        .hero h1 span.teal { color: var(--brand-teal-dark); }
+
+        .hero p {
+            font-size: 17px;
+            color: var(--text-muted);
+            margin-bottom: 34px;
+            max-width: 600px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--brand-orange);
+            color: #ffffff;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.25s;
+            box-shadow: 0 8px 20px rgba(243, 128, 32, 0.28);
+        }
+
+        .btn-primary:hover {
+            background: var(--brand-orange-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: #ffffff;
+            color: var(--brand-navy);
+            padding: 15px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            border: 1.5px solid var(--brand-navy);
+            transition: all 0.25s;
+        }
+
+        .btn-outline:hover {
+            background: var(--brand-navy);
+            color: #ffffff;
+        }
+
+        /* Hero Right Showcase Card */
+        .hero-visual-card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 25px 50px rgba(11, 37, 69, 0.12);
+            border: 1px solid var(--border);
+            position: relative;
+        }
+
+        .hero-visual-card img {
+            width: 100%;
+            height: 330px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .floating-badge {
+            position: absolute;
+            bottom: -18px;
+            left: 30px;
+            right: 30px;
+            background: var(--brand-navy);
+            color: #ffffff;
+            padding: 16px 22px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 12px 25px rgba(11, 37, 69, 0.25);
+        }
+
+        .floating-badge strong {
+            color: var(--brand-orange);
+            font-size: 15px;
+            display: block;
+        }
+
+        .floating-badge span {
+            font-size: 12.5px;
+            color: #cbd5e1;
+        }
+
+        /* 3-Color Highlight Strip */
+        .stats-section {
+            margin-top: -35px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .stat-box {
+            background: #ffffff;
+            padding: 28px 30px;
+            border-radius: 12px;
+            box-shadow: 0 12px 30px rgba(11, 37, 69, 0.07);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .stat-box.navy { border-top: 4px solid var(--brand-navy); }
+        .stat-box.orange { border-top: 4px solid var(--brand-orange); }
+        .stat-box.teal { border-top: 4px solid var(--brand-teal); }
+
+        .stat-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+
+        .stat-box.navy .stat-icon { background: #eef4fa; color: var(--brand-navy); }
+        .stat-box.orange .stat-icon { background: #fff4eb; color: var(--brand-orange); }
+        .stat-box.teal .stat-icon { background: #ecfdf5; color: var(--brand-teal-dark); }
+
+        .stat-box h3 {
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--brand-navy);
+            line-height: 1.1;
+        }
+
+        .stat-box p {
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-top: 3px;
+        }
+
+        /* Common Section Styling */
+        section {
+            padding: 90px 0;
+        }
+
+        .section-head {
+            max-width: 720px;
+            margin: 0 auto 50px;
+            text-align: center;
+        }
+
+        .eyebrow {
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--brand-orange);
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .section-head h2 {
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--brand-navy);
+            margin-bottom: 12px;
+        }
+
+        .section-head p {
+            color: var(--text-muted);
+            font-size: 16px;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--brand-navy);
+            margin-bottom: 18px;
+            line-height: 1.25;
+        }
+
+        .about-text p {
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            font-size: 15.5px;
+        }
+
+        .check-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 24px;
+        }
+
+        .check-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--brand-navy);
+            background: var(--bg-surface);
+            padding: 12px 14px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .check-item i {
+            color: var(--brand-teal);
+            font-size: 16px;
+        }
+
+        .about-cards-stack {
+            display: grid;
+            gap: 20px;
+        }
+
+        .pillar-card {
+            background: #ffffff;
+            padding: 28px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            box-shadow: 0 10px 25px rgba(11, 37, 69, 0.05);
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+        }
+
+        .pillar-card i {
+            font-size: 26px;
+            padding: 14px;
+            border-radius: 10px;
+        }
+
+        .pillar-card.c-navy i { background: #eef4fa; color: var(--brand-navy); }
+        .pillar-card.c-teal i { background: #ecfdf5; color: var(--brand-teal-dark); }
+
+        .pillar-card h4 {
+            font-size: 18px;
+            color: var(--brand-navy);
+            margin-bottom: 6px;
+        }
+
+        .pillar-card p {
+            font-size: 14.5px;
+            color: var(--text-muted);
+        }
+
+        /* Services Section with Interactive Category Tabs */
+        .services-bg {
+            background: var(--bg-surface);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .filter-bar {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 42px;
+        }
+
+        .filter-btn {
+            background: #ffffff;
+            border: 1.5px solid var(--border);
+            padding: 11px 22px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--brand-navy);
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--brand-orange);
+        }
+
+        .filter-btn.active {
+            background: var(--brand-navy);
+            color: #ffffff;
+            border-color: var(--brand-navy);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .s-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 30px 26px;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .s-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px rgba(11, 37, 69, 0.08);
+            border-color: var(--brand-teal);
+        }
+
+        .s-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 10px;
+            background: #f1f5f9;
+            color: var(--brand-navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .s-card:hover .s-icon {
+            background: var(--brand-teal);
+            color: #ffffff;
+        }
+
+        .s-card h3 {
+            font-size: 19px;
+            color: var(--brand-navy);
+            margin-bottom: 10px;
+        }
+
+        .s-card p {
+            font-size: 14.5px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .s-cta {
+            color: var(--brand-orange);
+            font-weight: 700;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .s-cta:hover {
+            color: var(--brand-navy);
+        }
+
+        /* Contact & Enquiry Section */
+        .contact-section {
+            background: var(--brand-navy);
+            color: #ffffff;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            font-size: 34px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            line-height: 1.25;
+        }
+
+        .contact-info > p {
+            color: #cbd5e1;
+            margin-bottom: 32px;
+            font-size: 15.5px;
+        }
+
+        .info-tile {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            padding: 20px 22px;
+            border-radius: 10px;
+            margin-bottom: 16px;
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .info-tile i {
+            font-size: 20px;
+            color: var(--brand-teal);
+            margin-top: 3px;
+        }
+
+        .info-tile h4 {
+            font-size: 14px;
+            color: var(--brand-orange);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+
+        .info-tile p, .info-tile a {
+            color: #f8fafc;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        /* White Enquiry Form Card */
+        .form-card {
+            background: #ffffff;
+            color: var(--text-dark);
+            padding: 40px;
+            border-radius: 14px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+            border-top: 5px solid var(--brand-orange);
+        }
+
+        .form-card h3 {
+            font-size: 24px;
+            color: var(--brand-navy);
+            margin-bottom: 6px;
+        }
+
+        .form-card .hint {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        .row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .input-group {
+            margin-bottom: 16px;
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--brand-navy);
+            margin-bottom: 6px;
+        }
+
+        .input-group input,
+        .input-group select,
+        .input-group textarea {
+            width: 100%;
+            padding: 13px 14px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 14.5px;
+            background: #f8fafc;
+            transition: 0.2s;
+        }
+
+        .input-group input:focus,
+        .input-group select:focus,
+        .input-group textarea:focus {
+            outline: none;
+            border-color: var(--brand-teal);
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+        }
+
+        .btn-submit {
+            width: 100%;
+            justify-content: center;
+            background: var(--brand-navy);
+            color: #ffffff;
+            padding: 16px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: none;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.25s;
+        }
+
+        .btn-submit:hover {
+            background: var(--brand-teal-dark);
+        }
+
+        #formFeedback {
+            margin-top: 14px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 14.5px;
+        }
+
+        /* Footer */
+        footer {
+            background: #ffffff;
+            color: var(--text-muted);
+            padding: 45px 0 28px;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .footer-bottom {
+            padding-top: 22px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 13.5px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 960px) {
+            .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 34px; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 86px;
+                left: 0;
+                right: 0;
+                background: #ffffff;
+                padding: 24px;
+                border-bottom: 1px solid var(--border);
+                box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+                gap: 16px;
+            }
+            .nav-links.active { display: flex; }
+            .menu-btn { display: block; }
+            .row-2, .check-grid { grid-template-columns: 1fr; }
+        }
+    </style>
 </head>
 <body>
 
-    <!-- Top Info Bar -->
-    <div class="top-bar">
-        <div class="container top-bar-content">
-            <div><i class="fas fa-certificate"></i> Registered Class-3 Municipal & Govt. Contractor</div>
-            <div class="top-contacts">
+    <div class="brand-ribbon"></div>
+
+    <!-- Top Strip -->
+    <div class="top-strip">
+        <div class="container top-strip-inner">
+            <div class="top-badge">
+                <i class="fas fa-certificate"></i> Registered Class-3 Municipal & Government Infrastructure Contractor
+            </div>
+            <div class="top-links">
                 <a href="tel:+917993745484"><i class="fas fa-phone-alt"></i> +91 79937 45484</a>
                 <a href="mailto:kranthikumar.vemula799@gmail.com"><i class="fas fa-envelope"></i> kranthikumar.vemula799@gmail.com</a>
             </div>
         </div>
     </div>
 
-    <!-- Navigation -->
-    <header class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">
-                <div class="logo-badge">BOQ</div>
-                <div class="logo-text">
-                    <span class="brand-name">BOQ PROJECTS</span>
-                    <span class="brand-tagline">Infra & Civil Works</span>
+    <!-- White Corporate Header with Your Official Logo -->
+    <header>
+        <div class="container navbar">
+            <a href="#home" class="logo-wrap">
+                <img src="logo.png" alt="BOQ Projects Logo" class="logo-img"
+                     onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
+                <div id="logoFallback" class="logo-fallback">
+                    <div>
+                        <div class="logo-letters"><span class="l-b">B</span><span class="l-o">O</span><span class="l-q">Q</span></div>
+                        <span class="logo-sub">PROJECTS</span>
+                    </div>
                 </div>
             </a>
+
             <nav class="nav-links" id="navLinks">
                 <a href="#home">Home</a>
                 <a href="#about">About Us</a>
                 <a href="#services">Services</a>
-                <a href="#sectors">Sectors</a>
-                <a href="#contact" class="btn-nav">Get a Quote</a>
+                <a href="#contact" class="btn-quote">Get a Quote</a>
             </nav>
-            <div class="hamburger" id="hamburger">
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">
                 <i class="fas fa-bars"></i>
-            </div>
+            </button>
         </div>
     </header>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <span class="badge">50+ Years of Family Construction Legacy</span>
-            <h1>Building Strong Foundations for Government & Private Infrastructure</h1>
-            <p>End-to-end execution of Railway projects, Municipal tenders, CC & BT roads, Commercial/Residential buildings, Parks development, and Skilled Manpower solutions across Andhra Pradesh.</p>
-            <div class="hero-btns">
-                <a href="#contact" class="btn btn-primary">Send Project Enquiry <i class="fas fa-arrow-right"></i></a>
-                <a href="#services" class="btn btn-secondary">Explore Services</a>
+        <div class="container hero-grid">
+            <div>
+                <div class="pill-tag">
+                    <span class="pill-dot"></span> 50+ Years of Family Civil Construction Legacy
+                </div>
+                <h1>Precision <span class="orange">Engineering</span> & <span class="teal">Infrastructure</span> Execution</h1>
+                <p>Trusted Class-3 Contractors in Vijayawada delivering Government Tenders (Indian Railways & Municipal Corporations), Private Buildings, Parks Development, Dewatering, and Skilled Manpower solutions.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn-primary">Send Project Enquiry <i class="fas fa-arrow-right"></i></a>
+                    <a href="#services" class="btn-outline">Explore Capabilities</a>
+                </div>
             </div>
-            <div class="hero-stats">
-                <div class="stat-item">
-                    <h3>50+</h3>
-                    <p>Years Legacy</p>
-                </div>
-                <div class="stat-item">
-                    <h3>Class-3</h3>
-                    <p>Municipal License</p>
-                </div>
-                <div class="stat-item">
-                    <h3>100%</h3>
-                    <p>Quality & Safety</p>
+
+            <div class="hero-visual-card">
+                <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1000&q=85" alt="BOQ Projects Infrastructure Construction">
+                <div class="floating-badge">
+                    <div>
+                        <strong>BOQ Projects — Vijayawada</strong>
+                        <span>Railways • Municipal • Commercial • Manpower</span>
+                    </div>
+                    <i class="fas fa-hard-hat" style="font-size: 26px; color: #10b981;"></i>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- 3-Color Brand Metrics Bar -->
+    <div class="container stats-section">
+        <div class="stats-grid">
+            <div class="stat-box navy">
+                <div class="stat-icon"><i class="fas fa-award"></i></div>
+                <div>
+                    <h3>50+ Years</h3>
+                    <p>Family Construction Heritage</p>
+                </div>
+            </div>
+            <div class="stat-box orange">
+                <div class="stat-icon"><i class="fas fa-file-signature"></i></div>
+                <div>
+                    <h3>Class-3</h3>
+                    <p>Licensed Municipal Contractor</p>
+                </div>
+            </div>
+            <div class="stat-box teal">
+                <div class="stat-icon"><i class="fas fa-check-double"></i></div>
+                <div>
+                    <h3>100% BOQ</h3>
+                    <p>Transparent & On-Time Delivery</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- About Section -->
-    <section id="about" class="about section">
+    <section id="about">
         <div class="container about-grid">
             <div class="about-text">
-                <span class="section-subtitle">ABOUT BOQ PROJECTS</span>
-                <h2>Trusted Infrastructure Partner Headquartered in Vijayawada</h2>
-                <p>Backed by a proud 50-year family heritage in the civil construction industry, <strong>BOQ Projects</strong> delivers high-precision engineering, transparent billing (BOQ execution), and timely completion for both public sector tenders and private developments.</p>
-                <p>Led by <strong>Vemula Kranthi Kumar</strong>, we combine deep field expertise with modern project management to execute complex civil, structural, and municipal works.</p>
-                <ul class="about-list">
-                    <li><i class="fas fa-check-circle"></i> Licensed Municipal Corporation Contractor (Class-3)</li>
-                    <li><i class="fas fa-check-circle"></i> Experienced in Indian Railways & Govt. e-Procurement Tenders</li>
-                    <li><i class="fas fa-check-circle"></i> Heavy Machinery, Dewatering Fleet & Certified Workforce</li>
-                </ul>
-            </div>
-            <div class="about-cards">
-                <div class="info-card navy-card">
-                    <i class="fas fa-landmark"></i>
-                    <h4>Government Tenders</h4>
-                    <p>Strict adherence to DSR/SSR standards, quality audits, and timeline compliance for Railways & ULBs.</p>
+                <span class="eyebrow">ABOUT BOQ PROJECTS</span>
+                <h2>Built on Trust, Driven by Engineering Excellence</h2>
+                <p>Headquartered in Ajith Singh Nagar, Vijayawada, <strong>BOQ Projects</strong> builds upon a 50-year family legacy in civil engineering and public works execution.</p>
+                <p>Led by <strong>Vemula Kranthi Kumar</strong>, we execute Indian Railways tenders, Municipal Corporation infrastructure, private commercial/residential buildings, and large-scale manpower deployment with strict quality control.</p>
+
+                <div class="check-grid">
+                    <div class="check-item"><i class="fas fa-check-circle"></i> Indian Railways Tenders</div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i> Municipal Civil Works</div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i> Private Turnkey Buildings</div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i> Certified Site Manpower</div>
                 </div>
-                <div class="info-card amber-card">
-                    <i class="fas fa-hard-hat"></i>
-                    <h4>Turnkey Execution</h4>
-                    <p>From ground leveling and foundation to finishing, structural fabrication, and site handover.</p>
+            </div>
+
+            <div class="about-cards-stack">
+                <div class="pillar-card c-navy">
+                    <i class="fas fa-landmark"></i>
+                    <div>
+                        <h4>Government & PSU Tender Execution</h4>
+                        <p>Complete compliance with departmental SSR/DSR norms, quality audits, and timely milestone handovers for Railways & ULBs.</p>
+                    </div>
+                </div>
+                <div class="pillar-card c-teal">
+                    <i class="fas fa-cogs"></i>
+                    <div>
+                        <h4>Modern Fleet & Technical Workforce</h4>
+                        <p>Equipped with high-capacity dewatering pumps, earthmoving machinery, fabrication units, and experienced site engineers.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Services Section -->
-    <section id="services" class="services section bg-light">
+    <section id="services" class="services-bg">
         <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">OUR CORE CAPABILITIES</span>
-                <h2>Comprehensive Construction & Infra Services</h2>
-                <p>Delivering reliable civil engineering and workforce solutions tailored to project specifications.</p>
+            <div class="section-head">
+                <span class="eyebrow">WHAT WE DO</span>
+                <h2>Our Core Construction & Infra Services</h2>
+                <p>Filter by sector or click "Enquire Now" on any service to request a quotation.</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-cat="all">All Services</button>
+                <button class="filter-btn" data-cat="govt">Railways & Municipal</button>
+                <button class="filter-btn" data-cat="civil">Buildings & Roads</button>
+                <button class="filter-btn" data-cat="infra">Fabrication & Manpower</button>
             </div>
 
             <div class="services-grid">
-                <div class="service-card">
-                    <div class="icon-box"><i class="fas fa-train"></i></div>
-                    <h3>Railway Works & Tenders</h3>
-                    <p>Platform works, drainage systems, trackside civil infrastructure, boundary walls, and station development works.</p>
+                <div class="s-card" data-cat="govt">
+                    <div>
+                        <div class="s-icon"><i class="fas fa-train"></i></div>
+                        <h3>Railway Infrastructure Works</h3>
+                        <p>Platform works, station boundary walls, trackside drainage, pathways, and allied railway civil tenders.</p>
+                    </div>
+                    <a href="#contact" class="s-cta" onclick="pickService('Railway Works / Tender')">Enquire Now <i class="fas fa-arrow-right"></i></a>
                 </div>
 
-                <div class="service-card">
-                    <div class="icon-box"><i class="fas fa-city"></i></div>
-                    <h3>Municipal Corporation Works</h3>
-                    <p>Public infrastructure, storm water drains, culverts, sanitation blocks, and civic amenity upgrades.</p>
+                <div class="s-card" data-cat="govt">
+                    <div>
+                        <div class="s-icon"><i class="fas fa-city"></i></div>
+                        <h3>Municipal Corporation Works</h3>
+                        <p>Storm-water drains, culverts, community halls, sanitation blocks, and municipal civic upgrades.</p>
+                    </div>
+                    <a href="#contact" class="s-cta" onclick="pickService('Municipal Works')">Enquire Now <i class="fas fa-arrow-right"></i></a>
                 </div>
 
-                <div class="service-card">
-                    <div class="icon-box"><i class="fas fa-road"></i></div>
-                    <h3>CC Roads & BT Roads</h3>
-                    <p>Heavy-duty Cement Concrete (CC) roads, Bituminous (BT) road laying, kerbs, and paver block pathways.</p>
+                <div class="s-card" data-cat="civil">
+                    <div>
+                        <div class="s-icon"><i class="fas fa-road"></i></div>
+                        <h3>CC Roads & BT Road Laying</h3>
+                        <p>Durable Cement Concrete (CC) roads, Bituminous (BT) carpeting, kerbs, and interlocking paver pathways.</p>
+                    </div>
+                    <a href="#contact" class="s-cta" onclick="pickService('CC / BT Roads')">Enquire Now <i class="fas fa-arrow-right"></i></a>
                 </div>
 
-                <div class="service-card">
-                    <div class="icon-box"><i class="fas fa-building"></i></div>
-                    <h3>Private Building Construction</h3>
-                    <p>Residential apartments, commercial complexes, industrial sheds, and turnkey RCC structures.</p>
+                <div class="s-card" data-cat="civil">
+                    <div>
+                        <div class="s-icon"><i class="fas fa-building"></i></div>
+                        <h3>Private Building Construction</h3>
+                        <p>Residential apartments, commercial complexes, industrial sheds, and turnkey RCC structures.</p>
+                    </div>
+                    <a href="#contact" class="s-cta" onclick="pickService('Private Building Construction')">Enquire Now <i class="fas fa-arrow-right"></i></a>
                 </div>
 
-                <div class="service-card">
-                    <div class="icon-box"><i class="fas fa-tree"></i></div>
-                    <h3>Parks Development & Landscaping</h3>
-                    <p>Public park rejuvenation, walking tracks, gazebos, children play area civil works, and greenery setups.</p>
+                <div class="s-card" data-cat="govt">
+                    <div>
+                        <div class="s-icon"><i class="fas fa-tree"></i></div>
+                        <h3>Parks Development</h3>
+                        <p>Public park rejuvenation, walking tracks, gazebos, open gyms, compound walls, and landscaping.</p>
+                    </div>
+                    <a href="#contact" class="s-cta" onclick="pickService('Parks Development')">Enquire Now <i class="fas fa-arrow-right"></i></a>
                 </div>
 
-                <div class="service-card">
-                    <div class="icon-box"><i class="fas fa-water"></i></div>
-                    <h3>Dewatering & Ground Leveling</h3>
-                    <p>Emergency flood dewatering operations, deep excavation pumping, earthwork, and site grading.</p>
+                <div class="s-card" data-cat="civil">
+                    <div>
+                        <div class="s-icon"><i class="fas fa-water"></i></div>
+                        <h3>Dewatering & Ground Leveling</h3>
+                        <p>Emergency flood dewatering operations, excavation water pumping, earthwork, and site grading.</p>
+                    </div>
+                    <a href="#contact" class="s-cta" onclick="pickService('Dewatering & Ground Leveling')">Enquire Now <i class="fas fa-arrow-right"></i></a>
                 </div>
 
-                <div class="service-card">
-                    <div class="icon-box"><i class="fas fa-industry"></i></div>
-                    <h3>Structural & Fabrication Works</h3>
-                    <p>Heavy steel trusses, roofing sheds, MS gates, railings, and custom industrial metal fabrication.</p>
+                <div class="s-card" data-cat="infra">
+                    <div>
+                        <div class="s-icon"><i class="fas fa-industry"></i></div>
+                        <h3>Structural & Fabrication Works</h3>
+                        <p>Heavy steel trusses, industrial roofing sheds, MS gates, railings, and custom metal fabrication.</p>
+                    </div>
+                    <a href="#contact" class="s-cta" onclick="pickService('Structural & Fabrication')">Enquire Now <i class="fas fa-arrow-right"></i></a>
                 </div>
 
-                <div class="service-card">
-                    <div class="icon-box"><i class="fas fa-users-cog"></i></div>
-                    <h3>Manpower Supply</h3>
-                    <p>Skilled masons, bar benders, welders, site supervisors, and general civil labor for large-scale projects.</p>
+                <div class="s-card" data-cat="infra">
+                    <div>
+                        <div class="s-icon"><i class="fas fa-users"></i></div>
+                        <h3>Skilled Manpower Supply</h3>
+                        <p>Trained civil supervisors, masons, bar benders, welders, and general construction workforce.</p>
+                    </div>
+                    <a href="#contact" class="s-cta" onclick="pickService('Manpower Supply')">Enquire Now <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact & Enquiry Section -->
-    <section id="contact" class="contact section">
-        <div class="container">
-            <div class="contact-wrapper">
-                <!-- Contact Details -->
-                <div class="contact-info">
-                    <span class="section-subtitle light">GET IN TOUCH</span>
-                    <h2>Discuss Your Project or Tender Requirement</h2>
-                    <p>Looking for a reliable contractor, sub-contracting partner, or manpower supplier? Fill out the enquiry form and our team will reach out promptly.</p>
+    <!-- Contact & Direct Email Enquiry -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <span class="eyebrow">CONTACT US</span>
+                <h2>Let's Discuss Your Project or Tender</h2>
+                <p>Send us your project scope, BOQ enquiry, or manpower requirement. Details submitted here are delivered directly to our official email.</p>
 
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
-                            <div>
-                                <h4>Office Address</h4>
-                                <p>VMR Building, Ajith Singh Nagar,<br>Vijayawada - 520015, Andhra Pradesh</p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <div class="c-icon"><i class="fas fa-phone-alt"></i></div>
-                            <div>
-                                <h4>Phone / WhatsApp</h4>
-                                <p><a href="tel:+917993745484">+91 79937 45484</a></p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <div class="c-icon"><i class="fas fa-envelope"></i></div>
-                            <div>
-                                <h4>Email Address</h4>
-                                <p><a href="mailto:kranthikumar.vemula799@gmail.com">kranthikumar.vemula799@gmail.com</a></p>
-                            </div>
-                        </div>
+                <div class="info-tile">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Head Office Address</h4>
+                        <p>VMR Building, Ajith Singh Nagar,<br>Vijayawada - 520015, Andhra Pradesh</p>
                     </div>
                 </div>
 
-                <!-- Direct Email Enquiry Form -->
-                <div class="contact-form-box">
-                    <h3>Project Enquiry Form</h3>
-                    <form id="enquiryForm" action="https://formsubmit.co/kranthikumar.vemula799@gmail.com" method="POST">
-                        <!-- FormSubmit Configurations -->
-                        <input type="hidden" name="_subject" value="New Project Enquiry - BOQ Projects Website">
-                        <input type="hidden" name="_template" value="table">
-                        <input type="hidden" name="_captcha" value="false">
+                <div class="info-tile">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Phone & WhatsApp</h4>
+                        <p><a href="tel:+917993745484">+91 79937 45484</a></p>
+                    </div>
+                </div>
 
-                        <div class="form-group">
-                            <label for="name">Full Name / Organization *</label>
-                            <input type="text" id="name" name="Name_or_Company" placeholder="Enter your name or company name" required>
+                <div class="info-tile">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Official Email</h4>
+                        <p><a href="mailto:kranthikumar.vemula799@gmail.com">kranthikumar.vemula799@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <h3>Project Enquiry Form</h3>
+                <p class="hint">Fill in your details — our team will get back to you promptly.</p>
+
+                <form id="enquiryForm">
+                    <input type="hidden" name="_subject" value="New Project Enquiry - BOQ Projects">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <div class="input-group">
+                        <label for="fullName">Full Name / Company Name *</label>
+                        <input type="text" id="fullName" name="Name_or_Company" placeholder="Enter your name or organization" required>
+                    </div>
+
+                    <div class="row-2">
+                        <div class="input-group">
+                            <label for="phoneNum">Phone Number *</label>
+                            <input type="tel" id="phoneNum" name="Phone_Number" placeholder="+91 XXXXX XXXXX" required>
                         </div>
-
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="phone">Phone Number *</label>
-                                <input type="tel" id="phone" name="Phone_Number" placeholder="+91 XXXXX XXXXX" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="email">Email Address</label>
-                                <input type="email" id="email" name="Email" placeholder="you@example.com">
-                            </div>
+                        <div class="input-group">
+                            <label for="emailAddr">Email Address</label>
+                            <input type="email" id="emailAddr" name="Email" placeholder="you@example.com">
                         </div>
+                    </div>
 
-                        <div class="form-group">
-                            <label for="service">Work Category *</label>
-                            <select id="service" name="Service_Required" required>
-                                <option value="" disabled selected>Select required service</option>
+                    <div class="row-2">
+                        <div class="input-group">
+                            <label for="serviceType">Work Category *</label>
+                            <select id="serviceType" name="Work_Category" required>
+                                <option value="" disabled selected>Select service</option>
                                 <option value="Railway Works / Tender">Railway Works / Tender</option>
                                 <option value="Municipal Works">Municipal Works</option>
                                 <option value="CC / BT Roads">CC / BT Roads</option>
@@ -240,40 +1137,108 @@
                                 <option value="Other Civil Work">Other Civil Work</option>
                             </select>
                         </div>
-
-                        <div class="form-group">
-                            <label for="location">Project Location</label>
-                            <input type="text" id="location" name="Project_Location" placeholder="e.g., Vijayawada, Guntur, Amaravati...">
+                        <div class="input-group">
+                            <label for="siteLoc">Project Location</label>
+                            <input type="text" id="siteLoc" name="Location" placeholder="e.g., Vijayawada, Guntur">
                         </div>
+                    </div>
 
-                        <div class="form-group">
-                            <label for="message">Project Details / BOQ Scope *</label>
-                            <textarea id="message" name="Project_Details" rows="4" placeholder="Briefly describe your work requirements, timeline, or tender details..." required></textarea>
-                        </div>
+                    <div class="input-group">
+                        <label for="workDetails">Project Details / Message *</label>
+                        <textarea id="workDetails" name="Project_Details" rows="4" placeholder="Describe your work scope, timeline, or tender requirements..." required></textarea>
+                    </div>
 
-                        <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
-                            Submit Enquiry <i class="fas fa-paper-plane"></i>
-                        </button>
-                        <p id="formStatus" class="form-status"></p>
-                    </form>
-                </div>
+                    <button type="submit" class="btn-submit" id="submitBtn">
+                        Submit Enquiry <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <div id="formFeedback"></div>
+                </form>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <div class="footer-brand">
-                <h3>BOQ PROJECTS</h3>
-                <p>Civil Engineering, Government Tenders, Infrastructure & Manpower Contractors in Vijayawada.</p>
+    <!-- Clean White Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-flex">
+                <a href="#home" class="logo-wrap">
+                    <img src="logo.png" alt="BOQ Projects" style="height: 52px;"
+                         onerror="this.style.display='none';">
+                    <div>
+                        <strong style="color: var(--brand-navy); font-size: 18px;">BOQ PROJECTS</strong><br>
+                        <span style="font-size: 13px;">Civil Engineering, Govt. Tenders & Manpower Contractors</span>
+                    </div>
+                </a>
+                <div style="font-size: 14px; font-weight: 600; color: var(--brand-navy);">
+                    VMR Building, Ajith Singh Nagar, Vijayawada - 520015
+                </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 BOQ Projects. All Rights Reserved. | VMR Building, Ajith Singh Nagar, Vijayawada - 520015</p>
+                <span>&copy; 2026 BOQ Projects. All Rights Reserved.</span>
+                <span>Phone: +91 79937 45484 | kranthikumar.vemula799@gmail.com</span>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script>
+        // Mobile Menu
+        const menuBtn = document.getElementById('menuBtn');
+        const navLinks = document.getElementById('navLinks');
+        menuBtn.addEventListener('click', () => navLinks.classList.toggle('active'));
+        document.querySelectorAll('.nav-links a').forEach(a => {
+            a.addEventListener('click', () => navLinks.classList.remove('active'));
+        });
+
+        // Category Filter Tabs
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const cards = document.querySelectorAll('.s-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const cat = btn.getAttribute('data-cat');
+                cards.forEach(card => {
+                    card.style.display = (cat === 'all' || card.getAttribute('data-cat') === cat) ? 'flex' : 'none';
+                });
+            });
+        });
+
+        // Pre-select service on card click
+        function pickService(val) {
+            document.getElementById('serviceType').value = val;
+        }
+
+        // Direct Email Form Submission
+        const form = document.getElementById('enquiryForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const feedback = document.getElementById('formFeedback');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = 'Sending... <i class="fas fa-spinner fa-spin"></i>';
+            feedback.textContent = '';
+
+            fetch("https://formsubmit.co/ajax/kranthikumar.vemula799@gmail.com", {
+                method: "POST",
+                body: new FormData(form)
+            })
+            .then(res => res.json())
+            .then(() => {
+                feedback.style.color = "#059669";
+                feedback.textContent = "Thank you! Your enquiry has been sent to BOQ Projects.";
+                form.reset();
+            })
+            .catch(() => {
+                feedback.style.color = "#dc2626";
+                feedback.textContent = "Error sending enquiry. Please call +91 79937 45484 directly.";
+            })
+            .finally(() => {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = 'Submit Enquiry <i class="fas fa-paper-plane"></i>';
+            });
+        });
+    </script>
 </body>
 </html>
